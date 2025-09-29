@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Museu Virtual</title>
+    <link rel="stylesheet" href="style_base.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="container__left">
+          <h1>Museu Virtual de Pinturas Clássicas</h1>
+          <p>Explore as obras mais icônicas da história da arte</p>
+        </div>
+
+        <div class="container__central">
+          <a>Estilos :</a>
+          <a class="btn button_1" href="./index.html">Classic</a>
+          <a class="btn button_2" href="./modern.html">Modern</a>
+        </div>
+        <div class="container__right">
+          <input class="box" type="checkbox" id="button_check" />
+          <label class="label" for="button_check">
+            <i class="fa-solid fa-moon"></i>
+            <i class="fa-solid fa-sun"></i>
+            <div class="ball"></div>
+          </label>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="container__top">
+        <div class="frame frame_front"></div>
+        <div class=" frame frame_1"></div>
+        <div class=" frame frame_2"></div>
+        <div class="frame frame_3"></div>
+        <div class="frame frame_4"></div>
+        <div class="frame frame_5"></div>
+      </div>
+        
+        <div class="container__low">
+          <div class="container__info1">
+            <h2> A Criação de Adão</h2>
+            <p> Michelangelo </p>
+            <span> A criação de Adão é a representação da passagem bíblica em que o criador do mundo, 
+              Deus, dá origem à humanidade, simbolizada na figura do primeiro homem, Adão.</span>
+          </div>
+          <div class="container__info2">
+            <h3> O Nascimento de Vênus</h3>
+            <p> Sandro Botticelli </p>
+            <span>Inspirada na mitologia romana, Vênus aparece nua no centro da pintura sobre uma grande concha, que por sua vez, está repousada sobre a água do mar. Observe que Vênus está banhada de luz exaltando a pureza da alma da deusa.</span>
+          </div>
+          <div class="container__info3">
+            <h4> A Escola de Atenas</h4>
+            <p> Raffaello Sanzio </p>
+            <span>A obra tem como tema central a Filosofia e retrata pensadores da Grécia Antiga. No centro da pintura, Platão segura o “Timeu” e Aristóteles, a “Ética a Nicômaco”, obras que abordam temas como natureza, mundo físico, ética e racionalidade.
+            </span>
+          </div>
+        </div>
+    </main>
+
+    <footer>
+      &copy; 2025 Museu Virtual. Desenvolvido com por Flira.
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,320 @@
+@import url("https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  background-color: #536162;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  transition: background 0.2s linear;
+}
+
+body.dark {
+  background-color: #f3f4ed;
+}
+
+.box {
+  opacity: 0;
+  position: absolute;
+}
+
+header {
+  height: 80px;
+  width: 800px;
+  background-color: #424642;
+  display: flex;
+  border-radius: 0px 0px 0px 0px;
+-moz-border-radius: 0px 0px 0px 0px;
+-webkit-border-radius: 0px 0px 0px 0px;
+border: 5px ridge #C06014;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+}
+
+.container__central {
+  height: 70px;
+  width: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+a {
+  font-family: "Grenze Gotisch", serif;
+  font-weight: 590;
+  font-optical-sizing: auto;
+  font-size: 18px;
+  color: #f3f4edc0;
+
+}
+
+.btn {
+ font-family: "Cinzel", serif;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 5px 5px;
+  background-color: #caae70;
+  color: #424642;
+  border: 0;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #424642;
+  color: #caae70;
+  border: 1px solid #fff;
+  transition: 0.5s;
+}
+
+.container__left {
+  height: 70px;
+  width: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+h1 {
+  font-family: "Grenze Gotisch", serif;
+  font-optical-sizing: auto;
+  font-size: 22px;
+  color: #f3f4edbb;
+  }
+
+p {
+  font-family: 'Cinzel', serif;
+  font-weight: 300;
+  font-optical-sizing: auto;
+  font-size: 14px;
+  color: #C06014;
+}
+
+.container__right {
+  height: 70px;
+  width: 140px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.label {
+  background-color: #2f352f;
+  height: 20px;
+  width: 45px;
+  padding: 5px;
+  gap: 6px;
+  margin: 25px;
+  display: flex;
+  align-items: center;
+  border-radius: 50px;
+  position: relative;
+  transform: scale(1.5);
+  cursor: pointer;
+}
+
+.fa-moon {
+  color: #caae70;
+  height: 17px;
+  width: 50px;
+}
+
+.fa-sun {
+  color: #e4d82f;
+  height: 17px;
+  width: 50px;
+}
+
+.label .ball {
+  background-color: #fff;
+  height: 18px;
+  width: 19px;
+  border-radius: 50px;
+  position: absolute;
+  transform: translateX(0px);
+  transition: transform 0.2s linear;
+}
+
+.box:checked + .label .ball {
+  transform: translateX(17px);
+}
+
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.container__top {
+  height: 300px;
+  width: 800px;
+  margin: 10px;
+  background-image: url("./assets/background.jpg");
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0px 0px 0px 0px;
+-moz-border-radius: 0px 0px 0px 0px;
+-webkit-border-radius: 0px 0px 0px 0px;
+border: 5px ridge #C06014;
+}
+
+.frame_1 {
+  height: 250px;
+  width: 150px;
+  background-image: url("./assets/photo1.jpg");
+  background-size: cover;
+  flex-grow: 2;
+  border: 1px solid  #f3f4edbb;
+}
+
+.frame_2 {
+  height: 250px;
+  width: 150px;
+  background-image: url("./assets/photo2.jpg");
+  background-size: cover;
+  flex-grow: 2;
+  border: 1px solid  #f3f4edbb;
+}
+
+.frame_3 {
+  height: 250px;
+  width: 150px;
+  background-image: url("./assets/photo3.jpg");
+  background-size: cover;
+  flex-grow: 3;
+  border: 1px solid  #f3f4edbb;
+}
+
+.frame:hover {
+  flex-grow: 4;
+  transition: 2s;
+  -webkit-box-shadow: 2px 6px 3px 0px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: 2px 6px 3px 0px rgba(0, 0, 0, 0.75);
+  box-shadow: 2px 6px 3px 0px rgba(0, 0, 0, 0.75);
+}
+
+.container__low {
+  height: 120px;
+  width: 800px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.container__info1 {
+  height: 130px;
+  width: 270px;
+  border-radius: 0px 0px 0px 0px;
+  -moz-border-radius: 0px 0px 0px 0px;
+  -webkit-border-radius: 0px 0px 0px 0px;
+  border: 5px ridge #f38e3b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #f3f4edbb;
+  gap: 4px;
+}
+
+span {
+  font-size: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0 5px;
+}
+
+.container__info1 h2 {
+  font-family: 'Cinzel', serif;
+    font-size: 22px;
+    font-weight: auto;
+}
+
+.container__info1 p {
+  font-family: 'Cinzel', serif;
+  font-size: 16px;
+  font-weight: 450;
+}
+
+.container__info2 {
+  height: 130px;
+  width: 270px;
+  border-radius: 0px 0px 0px 0px;
+  -moz-border-radius: 0px 0px 0px 0px;
+  -webkit-border-radius: 0px 0px 0px 0px;
+  border: 5px ridge #f38e3b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #f3f4edbb;
+  gap: 4px;
+}
+
+.container__info2 h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  font-weight: auto;
+}
+
+.container__info2 p {
+  font-family: 'Cinzel', serif;
+      font-size: 16px;
+      font-weight: 450;
+}
+
+.container__info3 {
+  height: 130px;
+  width: 270px;
+  border-radius: 0px 0px 0px 0px;
+  -moz-border-radius: 0px 0px 0px 0px;
+  -webkit-border-radius: 0px 0px 0px 0px;
+  border: 5px ridge #f38e3b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #f3f4edbb;
+  gap: 4px;
+}
+
+.container__info3 h4 {
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  font-weight: auto;
+}
+
+.container__info3 p {
+  font-family: 'Cinzel', serif;
+      font-size: 16px;
+      font-weight: 450;
+}
+
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.8rem;
+  color: #242323;
+  margin-top: 20px;
+}
+

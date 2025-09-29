@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Museu Virtual</title>
+    <link rel="stylesheet" href="style_modern.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="cont__left">
+        <h1>Museu Virtual de Pinturas Modernas</h1>
+        <p>Explore as obras mais icônicas da história da arte</p>
+      </div>
+
+      <div class="cont__center">
+        <a>Estilos :</a>
+        <a class="btn button_1" href="./index.html">Classic</a>
+        <a class="btn button_2" href="./modern.html">Modern</a>
+      </div>
+
+      <div class="cont__right">
+        <input class="box" type="checkbox" id="button_check" />
+        <label class="label" for="button_check">
+          <i class="fa-regular fa-moon"></i>
+          <i class="fa-regular fa-sun"></i>
+          <div class="ball"></div>
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <div class="center__top">
+        <div class="center__MediumSlider">
+        <div class="center__slider">
+            <img src="./assets/photo5.jpg" alt="art5">
+            <img src="./assets/photo6.png" alt="art6">
+            <img src="./assets/photo7.png" alt="art7">
+            <img src="./assets/photo8.png" alt="art8">
+        </div>
+        <button id="PreviousSlide">◀</button>
+        <button class="button__left" id="NextSlide">▶</button>
+        </div>
+        </div>
+
+      <div class="center__low">
+        <nav></nav>
+      </div>
+    </main>
+
+    <footer>&copy; 2025 Museu Virtual. Desenvolvido com por Flira.</footer>
+    <script src="app.js"></script>
+    <script src="app__modern.js"></script>
+  </body>
+</html>
